@@ -276,12 +276,12 @@
   "source": "Optimal Blue Mortgage Market Indices (OBMMI), via FRED",
   "copyright": "Copyright Optimal Blue, LLC",
   "link": "https://www2.optimalblue.com/obmmi",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "types": {
    "conv30": {
     "label": "30-year conventional",
     "series": "OBMMIC30YF",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "rate": 7.26,
     "prev": 7.12,
     "history": [
@@ -494,7 +494,7 @@
       7.12
      ],
      [
-      "2026-12-02",
+      "2026-12-03",
       7.26
      ]
     ]
@@ -502,8 +502,8 @@
    "conv15": {
     "label": "15-year conventional",
     "series": "OBMMIC15YF",
-    "date": "2026-12-02",
-    "rate": 6.57,
+    "date": "2026-12-03",
+    "rate": 6.54,
     "prev": 6.43,
     "history": [
      [
@@ -715,16 +715,16 @@
       6.43
      ],
      [
-      "2026-12-02",
-      6.57
+      "2026-12-03",
+      6.54
      ]
     ]
    },
    "fha30": {
     "label": "30-year FHA",
     "series": "OBMMIFHA30YF",
-    "date": "2026-12-02",
-    "rate": 7.01,
+    "date": "2026-12-03",
+    "rate": 7.12,
     "prev": 6.95,
     "history": [
      [
@@ -936,16 +936,16 @@
       6.95
      ],
      [
-      "2026-12-02",
-      7.01
+      "2026-12-03",
+      7.12
      ]
     ]
    },
    "va30": {
     "label": "30-year VA",
     "series": "OBMMIVA30YF",
-    "date": "2026-12-02",
-    "rate": 6.87,
+    "date": "2026-12-03",
+    "rate": 6.89,
     "prev": 6.75,
     "history": [
      [
@@ -1157,16 +1157,16 @@
       6.75
      ],
      [
-      "2026-12-02",
-      6.87
+      "2026-12-03",
+      6.89
      ]
     ]
    },
    "jumbo30": {
     "label": "30-year jumbo",
     "series": "OBMMIJUMBO30YF",
-    "date": "2026-12-02",
-    "rate": 7.48,
+    "date": "2026-12-03",
+    "rate": 7.41,
     "prev": 7.49,
     "history": [
      [
@@ -1378,8 +1378,8 @@
       7.49
      ],
      [
-      "2026-12-02",
-      7.48
+      "2026-12-03",
+      7.41
      ]
     ]
    }
