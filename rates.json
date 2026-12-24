@@ -276,14 +276,14 @@
   "source": "Optimal Blue Mortgage Market Indices (OBMMI), via FRED",
   "copyright": "Copyright Optimal Blue, LLC",
   "link": "https://www2.optimalblue.com/obmmi",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "types": {
    "conv30": {
     "label": "30-year conventional",
     "series": "OBMMIC30YF",
-    "date": "2026-12-21",
-    "rate": 7.2,
-    "prev": 7.09,
+    "date": "2026-12-22",
+    "rate": 7.19,
+    "prev": 7.14,
     "history": [
      [
       "2025-12-26",
@@ -494,17 +494,17 @@
       7.18
      ],
      [
-      "2026-12-21",
-      7.2
+      "2026-12-22",
+      7.19
      ]
     ]
    },
    "conv15": {
     "label": "15-year conventional",
     "series": "OBMMIC15YF",
-    "date": "2026-12-21",
-    "rate": 6.76,
-    "prev": 6.55,
+    "date": "2026-12-22",
+    "rate": 6.49,
+    "prev": 6.54,
     "history": [
      [
       "2025-12-26",
@@ -715,17 +715,17 @@
       6.61
      ],
      [
-      "2026-12-21",
-      6.76
+      "2026-12-22",
+      6.49
      ]
     ]
    },
    "fha30": {
     "label": "30-year FHA",
     "series": "OBMMIFHA30YF",
-    "date": "2026-12-21",
-    "rate": 6.95,
-    "prev": 6.88,
+    "date": "2026-12-22",
+    "rate": 6.99,
+    "prev": 6.9,
     "history": [
      [
       "2025-12-26",
@@ -936,17 +936,17 @@
       6.94
      ],
      [
-      "2026-12-21",
-      6.95
+      "2026-12-22",
+      6.99
      ]
     ]
    },
    "va30": {
     "label": "30-year VA",
     "series": "OBMMIVA30YF",
-    "date": "2026-12-21",
-    "rate": 6.85,
-    "prev": 6.73,
+    "date": "2026-12-22",
+    "rate": 6.82,
+    "prev": 6.77,
     "history": [
      [
       "2025-12-26",
@@ -1157,17 +1157,17 @@
       6.81
      ],
      [
-      "2026-12-21",
-      6.85
+      "2026-12-22",
+      6.82
      ]
     ]
    },
    "jumbo30": {
     "label": "30-year jumbo",
     "series": "OBMMIJUMBO30YF",
-    "date": "2026-12-21",
-    "rate": 7.28,
-    "prev": 7.12,
+    "date": "2026-12-22",
+    "rate": 7.36,
+    "prev": 7.3,
     "history": [
      [
       "2025-12-26",
@@ -1378,8 +1378,8 @@
       7.29
      ],
      [
-      "2026-12-21",
-      7.28
+      "2026-12-22",
+      7.36
      ]
     ]
    }
