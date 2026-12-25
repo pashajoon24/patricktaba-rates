@@ -1,16 +1,11 @@
 {
  "source": "Freddie Mac Primary Mortgage Market Survey",
- "week": "2026-12-17",
- "rate30": 7.15,
- "rate30_prev": 7.23,
- "rate15": 6.55,
- "rate15_prev": 6.51,
+ "week": "2026-12-24",
+ "rate30": 7.21,
+ "rate30_prev": 7.15,
+ "rate15": 6.59,
+ "rate15_prev": 6.55,
  "history": [
-  [
-   "2025-12-18",
-   6.21,
-   5.47
-  ],
   [
    "2025-12-24",
    6.18,
@@ -270,19 +265,24 @@
    "2026-12-17",
    7.15,
    6.55
+  ],
+  [
+   "2026-12-24",
+   7.21,
+   6.59
   ]
  ],
  "obmmi": {
   "source": "Optimal Blue Mortgage Market Indices (OBMMI), via FRED",
   "copyright": "Copyright Optimal Blue, LLC",
   "link": "https://www2.optimalblue.com/obmmi",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "types": {
    "conv30": {
     "label": "30-year conventional",
     "series": "OBMMIC30YF",
-    "date": "2026-12-22",
-    "rate": 7.19,
+    "date": "2026-12-23",
+    "rate": 7.2,
     "prev": 7.14,
     "history": [
      [
@@ -494,17 +494,17 @@
       7.18
      ],
      [
-      "2026-12-22",
-      7.19
+      "2026-12-23",
+      7.2
      ]
     ]
    },
    "conv15": {
     "label": "15-year conventional",
     "series": "OBMMIC15YF",
-    "date": "2026-12-22",
-    "rate": 6.49,
-    "prev": 6.54,
+    "date": "2026-12-23",
+    "rate": 6.67,
+    "prev": 6.43,
     "history": [
      [
       "2025-12-26",
@@ -715,17 +715,17 @@
       6.61
      ],
      [
-      "2026-12-22",
-      6.49
+      "2026-12-23",
+      6.67
      ]
     ]
    },
    "fha30": {
     "label": "30-year FHA",
     "series": "OBMMIFHA30YF",
-    "date": "2026-12-22",
-    "rate": 6.99,
-    "prev": 6.9,
+    "date": "2026-12-23",
+    "rate": 7.04,
+    "prev": 6.96,
     "history": [
      [
       "2025-12-26",
@@ -936,17 +936,17 @@
       6.94
      ],
      [
-      "2026-12-22",
-      6.99
+      "2026-12-23",
+      7.04
      ]
     ]
    },
    "va30": {
     "label": "30-year VA",
     "series": "OBMMIVA30YF",
-    "date": "2026-12-22",
-    "rate": 6.82,
-    "prev": 6.77,
+    "date": "2026-12-23",
+    "rate": 6.84,
+    "prev": 6.87,
     "history": [
      [
       "2025-12-26",
@@ -1157,17 +1157,17 @@
       6.81
      ],
      [
-      "2026-12-22",
-      6.82
+      "2026-12-23",
+      6.84
      ]
     ]
    },
    "jumbo30": {
     "label": "30-year jumbo",
     "series": "OBMMIJUMBO30YF",
-    "date": "2026-12-22",
-    "rate": 7.36,
-    "prev": 7.3,
+    "date": "2026-12-23",
+    "rate": 7.18,
+    "prev": 7.47,
     "history": [
      [
       "2025-12-26",
@@ -1378,8 +1378,8 @@
       7.29
      ],
      [
-      "2026-12-22",
-      7.36
+      "2026-12-23",
+      7.18
      ]
     ]
    }
